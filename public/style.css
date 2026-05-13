@@ -1,0 +1,141 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7fb;
+  color: #1d2939;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: min(600px, 100%);
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.9rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+textarea {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 1rem;
+  line-height: 1.6;
+  resize: vertical;
+  min-height: 180px;
+}
+
+button {
+  margin-top: 16px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 999px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.status {
+  margin-top: 16px;
+  min-height: 24px;
+  font-weight: 600;
+}
+
+.status.success {
+  color: #166534;
+}
+
+.status.error {
+  color: #b91c1c;
+}
+
+.notes-panel {
+  margin-top: 28px;
+}
+
+.notes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.notes-header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.notes-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.note-item,
+.empty-state {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.note-item:last-child,
+.empty-state:last-child {
+  border-bottom: none;
+}
+
+.note-text {
+  margin-bottom: 8px;
+  white-space: pre-wrap;
+}
+
+.note-meta {
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.empty-state {
+  color: #64748b;
+}
+
+button#refresh-notes {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #1d2939;
+}
+
+button#refresh-notes:hover {
+  background: #eff6ff;
+}

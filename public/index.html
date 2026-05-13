@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Note Taker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Simple Note Taker</h1>
+    <form id="note-form">
+      <label for="note-input">Write your note:</label>
+      <textarea id="note-input" name="note" rows="8" placeholder="Type your note here..."></textarea>
+      <button type="submit">Save</button>
+    </form>
+    <div id="status-message" class="status"></div>
+
+    <section class="notes-panel">
+      <div class="notes-header">
+        <h2>Saved Notes</h2>
+        <button id="refresh-notes" type="button">Refresh</button>
+      </div>
+      <ul id="notes-list" class="notes-list">
+        <li class="empty-state">No notes saved yet.</li>
+      </ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
